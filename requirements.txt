@@ -1,0 +1,63 @@
+# ============================================================
+# PROJECT REQUIREMENTS — XTTS v2 Voice Cloning Pipeline
+# ============================================================
+#
+# Python Version (REQUIRED — not installed via pip):
+#   Python 3.10.x ONLY
+#
+# System Dependencies (REQUIRED — not installed via pip):
+#   - FFmpeg >= 6.x (must be on PATH)
+#   - Tk/Tcl (for tkinter file dialog — included in default Python installer)
+#   - Microsoft Visual C++ Build Tools (Windows, for some wheels)
+#
+# Post-install steps (MANDATORY):
+#   python -c "import nltk; nltk.download('punkt')"
+#
+# DO NOT UPGRADE VERSIONS unless explicitly tested.
+# ============================================================
+
+
+# -----------------------------
+# PyTorch (CRITICAL PIN)
+# -----------------------------
+torch==2.1.2
+torchaudio==2.1.2
+torchvision==0.16.2
+
+
+# -----------------------------
+# Coqui TTS + XTTS
+# -----------------------------
+TTS==0.22.0
+
+
+# -----------------------------
+# Transformers (XTTS dependency)
+# -----------------------------
+transformers==4.36.2
+tokenizers==0.15.2
+
+
+# -----------------------------
+# Audio processing
+# -----------------------------
+soundfile==0.12.1
+librosa==0.10.1
+numpy==1.26.4
+scipy==1.11.4
+
+
+# -----------------------------
+# Text processing
+# -----------------------------
+nltk==3.8.1
+regex==2023.12.25
+num2words==0.5.13
+
+
+# -----------------------------
+# Utilities
+# -----------------------------
+tqdm==4.66.1
+PyYAML==6.0.1
+packaging==23.2
